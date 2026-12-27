@@ -196,6 +196,16 @@
       "createdAt": "2026-12-27T19:42:58.990Z",
       "quantity": 1,
       "dateFrozen": null
+    },
+    {
+      "id": "gh-1798400588406-d7xcek",
+      "name": "Pelman mushroom perogies",
+      "category": "meat-poultry",
+      "notes": null,
+      "addedBy": null,
+      "createdAt": "2026-12-27T19:43:08.406Z",
+      "quantity": 1,
+      "dateFrozen": null
     }
   ],
   "fridge": [
