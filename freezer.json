@@ -68,16 +68,6 @@
       "notes": "bag"
     },
     {
-      "id": "seed-14",
-      "dateFrozen": null,
-      "addedBy": null,
-      "createdAt": "2026-09-06T22:11:41.839Z",
-      "name": "Store-bought stew",
-      "category": "meals-leftovers",
-      "quantity": 1,
-      "notes": "bag"
-    },
-    {
       "id": "gh-1788733210203-b5opih",
       "name": "Frozen shrimp",
       "category": "seafood",
