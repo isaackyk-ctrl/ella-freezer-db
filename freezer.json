@@ -207,6 +207,16 @@
       "createdAt": "2026-12-27T19:43:26.766Z",
       "quantity": 3,
       "dateFrozen": null
+    },
+    {
+      "id": "gh-1798400617419-8k4lzf",
+      "name": "Italian sausage bag",
+      "category": "meat-poultry",
+      "notes": null,
+      "addedBy": null,
+      "createdAt": "2026-12-27T19:43:37.418Z",
+      "quantity": 3,
+      "dateFrozen": null
     }
   ],
   "fridge": [
