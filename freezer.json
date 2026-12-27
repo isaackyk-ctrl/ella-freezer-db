@@ -186,6 +186,16 @@
       "createdAt": "2026-10-17T16:21:49.359Z",
       "quantity": 1,
       "dateFrozen": null
+    },
+    {
+      "id": "gh-1798400578991-mv2ahv",
+      "name": "Pelman onion perogies",
+      "category": "meat-poultry",
+      "notes": null,
+      "addedBy": null,
+      "createdAt": "2026-12-27T19:42:58.990Z",
+      "quantity": 1,
+      "dateFrozen": null
     }
   ],
   "fridge": [
