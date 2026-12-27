@@ -197,6 +197,16 @@
       "createdAt": "2026-12-27T19:43:08.406Z",
       "quantity": 1,
       "dateFrozen": null
+    },
+    {
+      "id": "gh-1798400606766-q3stvh",
+      "name": "Chicken thighs boneless",
+      "category": "meat-poultry",
+      "notes": null,
+      "addedBy": null,
+      "createdAt": "2026-12-27T19:43:26.766Z",
+      "quantity": 3,
+      "dateFrozen": null
     }
   ],
   "fridge": [
