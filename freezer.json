@@ -911,6 +911,16 @@
       "createdAt": "2026-10-21T20:25:48.359Z",
       "quantity": 2,
       "purchaseDate": null
+    },
+    {
+      "id": "gh-1798400636584-b9q31v",
+      "name": "Canned tuna",
+      "category": "canned-goods",
+      "notes": null,
+      "addedBy": null,
+      "createdAt": "2026-12-27T19:43:56.584Z",
+      "quantity": 4,
+      "purchaseDate": null
     }
   ],
   "spices": [
